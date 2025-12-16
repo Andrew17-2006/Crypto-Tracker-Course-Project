@@ -1,0 +1,439 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		234518AE2EE2BDD400D3E268 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234518AD2EE2BDD400D3E268 /* SearchView.swift */; };
+		234CFCCF2EDED67500F97419 /* kursova_veretelnykApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCCE2EDED67500F97419 /* kursova_veretelnykApp.swift */; };
+		234CFCD12EDED67500F97419 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCD02EDED67500F97419 /* ContentView.swift */; };
+		234CFCD32EDED67700F97419 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 234CFCD22EDED67700F97419 /* Assets.xcassets */; };
+		234CFCD62EDED67700F97419 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 234CFCD52EDED67700F97419 /* Preview Assets.xcassets */; };
+		234CFCDF2EDED7BF00F97419 /* CryptoCoin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCDE2EDED7BF00F97419 /* CryptoCoin.swift */; };
+		234CFCE12EDED7DF00F97419 /* CryptoListViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCE02EDED7DF00F97419 /* CryptoListViewModel.swift */; };
+		234CFCE42EDED80100F97419 /* CryptoListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCE32EDED80100F97419 /* CryptoListView.swift */; };
+		234CFCE62EDED81100F97419 /* CryptoRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCE52EDED81100F97419 /* CryptoRowView.swift */; };
+		234CFCE82EDED82000F97419 /* WatchlistView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCE72EDED82000F97419 /* WatchlistView.swift */; };
+		234CFCEA2EDED82E00F97419 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCE92EDED82E00F97419 /* ProfileView.swift */; };
+		234CFCED2EDED84C00F97419 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCEC2EDED84C00F97419 /* NetworkService.swift */; };
+		234CFCEF2EDED85A00F97419 /* LocalStorageService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCEE2EDED85A00F97419 /* LocalStorageService.swift */; };
+		234CFCF22EDED88100F97419 /* Constants.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCF12EDED88100F97419 /* Constants.swift */; };
+		234CFCF42EDED88F00F97419 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCF32EDED88F00F97419 /* ImagePicker.swift */; };
+		234CFCF62EDED89D00F97419 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 234CFCF52EDED89D00F97419 /* Extensions.swift */; };
+		236C06222EEC0D0A004F1008 /* TrackingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 236C06212EEC0D0A004F1008 /* TrackingView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		234518AD2EE2BDD400D3E268 /* SearchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		234CFCCB2EDED67500F97419 /* kursova_veretelnyk.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = kursova_veretelnyk.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		234CFCCE2EDED67500F97419 /* kursova_veretelnykApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = kursova_veretelnykApp.swift; sourceTree = "<group>"; };
+		234CFCD02EDED67500F97419 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		234CFCD22EDED67700F97419 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		234CFCD52EDED67700F97419 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		234CFCDE2EDED7BF00F97419 /* CryptoCoin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoCoin.swift; sourceTree = "<group>"; };
+		234CFCE02EDED7DF00F97419 /* CryptoListViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoListViewModel.swift; sourceTree = "<group>"; };
+		234CFCE32EDED80100F97419 /* CryptoListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoListView.swift; sourceTree = "<group>"; };
+		234CFCE52EDED81100F97419 /* CryptoRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CryptoRowView.swift; sourceTree = "<group>"; };
+		234CFCE72EDED82000F97419 /* WatchlistView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchlistView.swift; sourceTree = "<group>"; };
+		234CFCE92EDED82E00F97419 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		234CFCEC2EDED84C00F97419 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		234CFCEE2EDED85A00F97419 /* LocalStorageService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStorageService.swift; sourceTree = "<group>"; };
+		234CFCF12EDED88100F97419 /* Constants.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constants.swift; sourceTree = "<group>"; };
+		234CFCF32EDED88F00F97419 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		234CFCF52EDED89D00F97419 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
+		236C06212EEC0D0A004F1008 /* TrackingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackingView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		234CFCC82EDED67500F97419 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		234CFCC22EDED67500F97419 = {
+			isa = PBXGroup;
+			children = (
+				234CFCCD2EDED67500F97419 /* kursova_veretelnyk */,
+				234CFCCC2EDED67500F97419 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		234CFCCC2EDED67500F97419 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				234CFCCB2EDED67500F97419 /* kursova_veretelnyk.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		234CFCCD2EDED67500F97419 /* kursova_veretelnyk */ = {
+			isa = PBXGroup;
+			children = (
+				234CFCCE2EDED67500F97419 /* kursova_veretelnykApp.swift */,
+				234CFCD02EDED67500F97419 /* ContentView.swift */,
+				234CFCD22EDED67700F97419 /* Assets.xcassets */,
+				234CFCDC2EDED78000F97419 /* Models */,
+				234CFCE22EDED7E700F97419 /* Views */,
+				234CFCDD2EDED79700F97419 /* ViewModels */,
+				234CFCEB2EDED83500F97419 /* Services */,
+				234CFCF02EDED86900F97419 /* Utilities */,
+				234CFCD42EDED67700F97419 /* Preview Content */,
+			);
+			path = kursova_veretelnyk;
+			sourceTree = "<group>";
+		};
+		234CFCD42EDED67700F97419 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				234CFCD52EDED67700F97419 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		234CFCDC2EDED78000F97419 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				234CFCDE2EDED7BF00F97419 /* CryptoCoin.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		234CFCDD2EDED79700F97419 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				234CFCE02EDED7DF00F97419 /* CryptoListViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		234CFCE22EDED7E700F97419 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				234CFCE32EDED80100F97419 /* CryptoListView.swift */,
+				234CFCE52EDED81100F97419 /* CryptoRowView.swift */,
+				234CFCE72EDED82000F97419 /* WatchlistView.swift */,
+				234CFCE92EDED82E00F97419 /* ProfileView.swift */,
+				234518AD2EE2BDD400D3E268 /* SearchView.swift */,
+				236C06212EEC0D0A004F1008 /* TrackingView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		234CFCEB2EDED83500F97419 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				234CFCEC2EDED84C00F97419 /* NetworkService.swift */,
+				234CFCEE2EDED85A00F97419 /* LocalStorageService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		234CFCF02EDED86900F97419 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+				234CFCF12EDED88100F97419 /* Constants.swift */,
+				234CFCF32EDED88F00F97419 /* ImagePicker.swift */,
+				234CFCF52EDED89D00F97419 /* Extensions.swift */,
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		234CFCCA2EDED67500F97419 /* kursova_veretelnyk */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 234CFCD92EDED67700F97419 /* Build configuration list for PBXNativeTarget "kursova_veretelnyk" */;
+			buildPhases = (
+				234CFCC72EDED67500F97419 /* Sources */,
+				234CFCC82EDED67500F97419 /* Frameworks */,
+				234CFCC92EDED67500F97419 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = kursova_veretelnyk;
+			productName = kursova_veretelnyk;
+			productReference = 234CFCCB2EDED67500F97419 /* kursova_veretelnyk.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		234CFCC32EDED67500F97419 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					234CFCCA2EDED67500F97419 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = 234CFCC62EDED67500F97419 /* Build configuration list for PBXProject "kursova_veretelnyk" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 234CFCC22EDED67500F97419;
+			productRefGroup = 234CFCCC2EDED67500F97419 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				234CFCCA2EDED67500F97419 /* kursova_veretelnyk */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		234CFCC92EDED67500F97419 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				234CFCD62EDED67700F97419 /* Preview Assets.xcassets in Resources */,
+				234CFCD32EDED67700F97419 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		234CFCC72EDED67500F97419 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				234CFCEA2EDED82E00F97419 /* ProfileView.swift in Sources */,
+				234CFCF22EDED88100F97419 /* Constants.swift in Sources */,
+				234CFCE62EDED81100F97419 /* CryptoRowView.swift in Sources */,
+				234CFCD12EDED67500F97419 /* ContentView.swift in Sources */,
+				234CFCEF2EDED85A00F97419 /* LocalStorageService.swift in Sources */,
+				234CFCE12EDED7DF00F97419 /* CryptoListViewModel.swift in Sources */,
+				234CFCED2EDED84C00F97419 /* NetworkService.swift in Sources */,
+				236C06222EEC0D0A004F1008 /* TrackingView.swift in Sources */,
+				234CFCE82EDED82000F97419 /* WatchlistView.swift in Sources */,
+				234CFCF62EDED89D00F97419 /* Extensions.swift in Sources */,
+				234CFCCF2EDED67500F97419 /* kursova_veretelnykApp.swift in Sources */,
+				234518AE2EE2BDD400D3E268 /* SearchView.swift in Sources */,
+				234CFCF42EDED88F00F97419 /* ImagePicker.swift in Sources */,
+				234CFCDF2EDED7BF00F97419 /* CryptoCoin.swift in Sources */,
+				234CFCE42EDED80100F97419 /* CryptoListView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		234CFCD72EDED67700F97419 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		234CFCD82EDED67700F97419 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		234CFCDA2EDED67700F97419 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"kursova_veretelnyk/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "nltu.kursova-veretelnyk";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		234CFCDB2EDED67700F97419 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"kursova_veretelnyk/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "nltu.kursova-veretelnyk";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		234CFCC62EDED67500F97419 /* Build configuration list for PBXProject "kursova_veretelnyk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				234CFCD72EDED67700F97419 /* Debug */,
+				234CFCD82EDED67700F97419 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		234CFCD92EDED67700F97419 /* Build configuration list for PBXNativeTarget "kursova_veretelnyk" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				234CFCDA2EDED67700F97419 /* Debug */,
+				234CFCDB2EDED67700F97419 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 234CFCC32EDED67500F97419 /* Project object */;
+}
